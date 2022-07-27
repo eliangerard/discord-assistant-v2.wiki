@@ -29,7 +29,7 @@
 
 7. Pega el código en la terminal y pulsa enter
 
-![image](https://user-images.githubusercontent.com/72888646/181146115-dbb9df8f-a7e3-4b87-8a76-1e1ef5c32637.png)
+![image](https://user-images.githubusercontent.com/72888646/181146596-b0e7a65b-4ac8-4c57-b0c6-2eb2e0c3e3a0.png)
 
 8. Si todo sale bien, verás el siguiente mensaje
 
