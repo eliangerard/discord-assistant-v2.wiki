@@ -198,4 +198,4 @@ Ya hemos llenado los primeros dos campos en la sección **Discord** así que con
 
 ![image](https://user-images.githubusercontent.com/72888646/181142981-86bb93fe-fdff-4b6f-8389-e27fc752e1f3.png)
 
-**Listo, tu bot ya está completamente pre-configurado, esta era la parte más larga del proceso, ahora continúa con la instalación y la autenticación**
+**Listo, tu bot ya está completamente pre-configurado, esta era la parte más larga del proceso, ahora continúa con la Instalación y la [Autenticación](https://github.com/eliangerard/discord-assistant-v2/wiki/%5BESP%5D-2.-Autenticaci%C3%B3n)**
