@@ -1,3 +1,4 @@
+# Actions Console
 1. Dirígete a la [Consola de Acciones](https://console.actions.google.com/)
 2. Pulsa el botón _**New Project**_
 
@@ -33,9 +34,13 @@
 
 ![image](https://user-images.githubusercontent.com/72888646/181135163-3ad598ef-31df-4f15-bf80-7ab29fb628ee.png)
 
+11. Coloca el archivo que acabas de descargar dentro de la carpeta _**keys**_ del bot
+
+![image](https://user-images.githubusercontent.com/72888646/181141428-98ccbd3f-654e-4415-bcf8-c4b001b73006.png)
+
 **Ahora que tu dispositivo está registrado, será necesario configurar una pantalla de consentimiento, si no realizamos los siguientes pasos, nuestras credenciales no funcionarán**
 
-### Consent Screen
+# Cloud Console
 
 1. Dirígete a la [Cloud Console](https://console.cloud.google.com/)
 
@@ -103,4 +108,76 @@
 
 ![image](https://user-images.githubusercontent.com/72888646/181138827-1e9d6452-bb01-40a8-98b9-c11b316312f5.png)
 
-# Configurando el config-template.json
+# Discord
+
+1. Dirígete a [Discord Developer](https://discord.com/developers/applications)
+
+2. Pulsa en _**New Application**_
+
+![image](https://user-images.githubusercontent.com/72888646/181139426-97bb6780-8c00-46c3-9ba9-6ed095fb14b3.png)
+
+3. Dale un nombre, este no será el nombre de tu bot, sino de tu proyecto
+
+![image](https://user-images.githubusercontent.com/72888646/181139503-3b2e082f-9c1a-4890-b25e-822ccbdff288.png)
+
+4. Una vez que te rediriga, identifica el **APPLICATION ID**, este será el que coloques en tu **config-template.json**, en el apartado **clientId**
+
+![image](https://user-images.githubusercontent.com/72888646/181139890-20558f17-37ce-4785-8ce8-2d60d3eb3b85.png)
+
+
+
+5. Pulsa en el apartado **Bot**
+
+![image](https://user-images.githubusercontent.com/72888646/181140047-f9f0fb3b-7db8-4583-a62c-230a9813d66c.png)
+
+6. Pulsa en _**Add Bot**_
+
+![image](https://user-images.githubusercontent.com/72888646/181140100-524e583e-b37f-4a90-8b1d-33005c65cc65.png)
+
+7. Pulsa en _**Yes, do it!**_
+
+![image](https://user-images.githubusercontent.com/72888646/181140207-bc00c6ec-32b1-4891-b368-d3d5ba0ac775.png)
+
+8. Ahora podrás configurar tu bot, dale el nombre que desees y si así lo quieres, puedes darle una foto de perfil
+
+![image](https://user-images.githubusercontent.com/72888646/181140337-6fc4f431-d2df-4616-8ecf-cd7df78b6dea.png)
+
+9. Ahora obtengamos el token del bot, pulsa en _**Reset Token**_
+
+![image](https://user-images.githubusercontent.com/72888646/181140442-3abd1ebe-4afb-4971-b5e3-f8f7ffda8bfa.png)
+
+10. Pulsa nuevamente en _**Yes, do it!**_
+
+![image](https://user-images.githubusercontent.com/72888646/181140501-5ae4a6af-946e-433d-a49e-fc98e5e5b893.png)
+
+11. Copia el token, ¡Cuidado! Este token debe permanecer ultra secreto, pues puede llegar a permitir raideos en tu servidor en las manos no deseadas
+
+![image](https://user-images.githubusercontent.com/72888646/181140995-717b5aff-7f49-4c23-8ec7-3f028235dfd1.png)
+
+12. Coloca el token en el apartado **token** del **config-template.json**
+
+![image](https://user-images.githubusercontent.com/72888646/181141248-f1bde48a-7685-4708-93f1-567c5e697b88.png)
+
+**Listo, ya solo falta terminar de llenar el _config-template.json_**
+
+# config.json
+
+Ya hemos llenado los primeros dos campos en la sección **Discord** así que continuemos:
+
+1. Asignemos en **client_key** la ruta y nombre de nuestro archivo, **¡INCLUYENDO EL .json!**, lucirá algo así
+
+![image](https://user-images.githubusercontent.com/72888646/181141921-318128f2-5f97-4a8e-bf82-f4896eda7152.png)
+
+2. Introduce las _**"wake_up_phrases"**_, estas serán las que el bot reconozca para cuando quieras consultar algo por voz, si usas más de una, deberás separarlas con un guión -
+
+![image](https://user-images.githubusercontent.com/72888646/181142093-00301f92-adb1-415e-bde4-821df2eca1f4.png)
+
+3. Indica el lenguaje que quieres utilizar, estos son los [idiomas que Google Assistant admite](https://www.sony-latin.com/es/electronics/support/articles/00201368) y estos los [idiomas que admite Wit-ai](https://wit.ai/faq), la herramienta para transcribir la voz que el bot utiliza, deberás escribir el [Código ISO 639-1 y la variante](https://chiptochip.es/blog/2015/04/20/codigos-de-idiomas-iso-etiqueta-ietf/) del idioma que utilizarás, por ejemplo, en-US o es-MX
+
+![image](https://user-images.githubusercontent.com/72888646/181142899-8e52b080-e15e-4089-8f52-8433942d1583.png)
+
+4. Indica la latitud y longitud del lugar que quieras que el asistente tome como referencia, para decir la hora y sugerencias de lugares cercanos
+
+![image](https://user-images.githubusercontent.com/72888646/181142981-86bb93fe-fdff-4b6f-8389-e27fc752e1f3.png)
+
+**Listo, tu bot ya está completamente pre-configurado, esta era la parte más larga del proceso, ahora continúa con la instalación y la autenticación**
