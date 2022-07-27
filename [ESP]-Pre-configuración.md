@@ -26,17 +26,13 @@
 
 ![image](https://user-images.githubusercontent.com/72888646/181134635-87f26500-8280-42ef-b611-62a8aea05057.png)
 
-9. Ahora, descarga las credenciales pulsando _**Download OAuth 2.0 credentials**_, mantén este archivo privado y seguro pues si alguien obtiene acceso a el podría consumir la cuota de tu proyecto, luego pulsa _**Next**_
+9. Pulsa _**Next**_ para continuar
 
 ![image](https://user-images.githubusercontent.com/72888646/181134974-59331830-e47b-4b2b-9f58-a74e7538a81a.png)
 
 10. Finalmente deberás pulsar en _**SKIP**_ puesto que nada de esto será necesario
 
 ![image](https://user-images.githubusercontent.com/72888646/181135163-3ad598ef-31df-4f15-bf80-7ab29fb628ee.png)
-
-11. Coloca el archivo que acabas de descargar dentro de la carpeta _**keys**_ del bot
-
-![image](https://user-images.githubusercontent.com/72888646/181141428-98ccbd3f-654e-4415-bcf8-c4b001b73006.png)
 
 **Ahora que tu dispositivo está registrado, será necesario configurar una pantalla de consentimiento, si no realizamos los siguientes pasos, nuestras credenciales no funcionarán**
 
@@ -108,6 +104,30 @@
 
 ![image](https://user-images.githubusercontent.com/72888646/181138827-1e9d6452-bb01-40a8-98b9-c11b316312f5.png)
 
+18. Una vez guardado, dirígete a **Credenciales**
+
+![image](https://user-images.githubusercontent.com/72888646/181144554-04125a35-4e04-42b0-bf2c-c1382fdf5643.png)
+
+19. Pulsa en _**+ CREAR CREDENCIALES**_
+
+![image](https://user-images.githubusercontent.com/72888646/181144623-ecaed5f2-9fd7-44a1-8767-b4ba8337d78f.png)
+
+20. Selecciona ID de cliente de OAuth
+
+![image](https://user-images.githubusercontent.com/72888646/181144649-424440e8-666a-402f-b88f-bbdb667f47e4.png)
+
+21. En tipo de aplicación, selecciona App de escritorio y pulsa en _**CREAR**_
+
+![image](https://user-images.githubusercontent.com/72888646/181144781-b5f4824f-0a37-47a3-b453-6140e917e68a.png)
+
+22. Descarga el JSON para el cliente OAuth
+
+![image](https://user-images.githubusercontent.com/72888646/181144971-4d2dffd8-7e48-4df2-8932-0cbb8493659c.png)
+
+23. Coloca el JSON en la carpeta **keys** del bot
+
+![image](https://user-images.githubusercontent.com/72888646/181145045-fec3fb34-a214-4c0d-8590-a954353ae212.png)
+
 # Discord
 
 1. Dirígete a [Discord Developer](https://discord.com/developers/applications)
@@ -123,8 +143,6 @@
 4. Una vez que te rediriga, identifica el **APPLICATION ID**, este será el que coloques en tu **config-template.json**, en el apartado **clientId**
 
 ![image](https://user-images.githubusercontent.com/72888646/181139890-20558f17-37ce-4785-8ce8-2d60d3eb3b85.png)
-
-
 
 5. Pulsa en el apartado **Bot**
 
